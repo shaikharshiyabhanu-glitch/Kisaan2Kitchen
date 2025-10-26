@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Registration | Farm2Table</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    /* Reset and body styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f0f4f8;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #2a7f62;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header nav {
+      margin-top: 10px;
+    }
+
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    header nav a:hover {
+      color: #c5e1dd;
+    }
+
+    h1 {
+      font-weight: 600;
+      font-size: 2em;
+    }
+
+    /* Center form */
+    .register-container {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .register-form {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .register-form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    .register-form input {
+      width: 100%;
+      padding: 12px 15px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1em;
+      transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    .register-form input:focus {
+      border-color: #2a7f62;
+      box-shadow: 0 0 5px rgba(42,127,98,0.3);
+      outline: none;
+    }
+
+    .register-form button {
+      width: 100%;
+      padding: 12px;
+      background: #2a7f62;
+      color: #fff;
+      font-size: 1.1em;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .register-form button:hover {
+      background: #1f5d46;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px 0;
+      background: #2a7f62;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    @media (max-width: 500px) {
+      .register-form {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Farmer Registration</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jbuyer.html">Buyer Registration</a>
+      <a href="products.html">Products</a>
+    </nav>
+  </header>
+
+  <div class="register-container">
+    <form class="register-form">
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+      <label for="farmname">Farm Name:</label>
+      <input type="text" id="farmname" placeholder="Enter your farm name" required>
+
+      <label for="location">Location:</label>
+      <input type="text" id="location" placeholder="Enter your location" required>
+
+      <label for="products">Products Grown:</label>
+      <input type="text" id="products" placeholder="List the products you grow" required>
+
+      <label for="contact">Contact Number:</label>
+      <input type="tel" id="contact" placeholder="Enter your contact number" required>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2025 Farm2Table</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,232 @@
+/* ---------- Base Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f0fdf4;
+  color: #1b4332;
+  line-height: 1.6;
+}
+
+/* ---------- Header ---------- */
+header {
+  background-color: #2d6a4f;
+  color: #fff;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin-bottom: 5px;
+  font-size: 2em;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #b7e4c7;
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.2)),
+              url('https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  font-size: 1.2em;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+}
+
+/* ---------- Golden Buttons ---------- */
+.button-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.golden-btn {
+  display: inline-block;
+  background-color: #d4af37; /* gold */
+  color: #1b4332; /* text */
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none; /* remove underline */
+  text-align: center;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+.golden-btn:hover {
+  background-color: #bfa22e;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ---------- About Section ---------- */
+.about {
+  background: #d8f3dc;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h3 {
+  color: #2d6a4f;
+  margin-bottom: 15px;
+  font-size: 2em;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1em;
+  color: #1b4332;
+}
+/* ---------- Products Page ---------- */
+.products {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f8fff8;
+}
+
+.products h2 {
+  color: #1b4332;
+  margin-bottom: 25px;
+  font-size: 2em;
+}
+
+/* Seasonal Table */
+.season-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.season-table th {
+  background-color: #d4af37;
+  color: #1b4332;
+  font-size: 1.2em;
+  padding: 15px;
+}
+
+.season-table td {
+  vertical-align: top;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+.season-table h4 {
+  color: #2d6a4f;
+  margin-bottom: 8px;
+  margin-top: 12px;
+  font-size: 1.1em;
+  text-decoration: underline;
+}
+
+.season-table ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.season-table li {
+  background: #f0fff0;
+  padding: 6px 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  font-size: 0.95em;
+  border-left: 3px solid #95d5b2;
+}
+
+/* ---------- Dairy Section ---------- */
+.dairy {
+  background-color: #fffdf5;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.dairy h2 {
+  color: #1b4332;
+  margin-bottom: 25px;
+}
+
+.dairy-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.dairy-card {
+  background: #ffffff;
+  border: 2px solid #f1e0a8;
+  border-radius: 10px;
+  padding: 15px 20px;
+  width: 220px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dairy-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.dairy-card h4 {
+  color: #2d6a4f;
+  margin-bottom: 8px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #2d6a4f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  font-size: 0.95em;
+}
+
+/* ---------- Responsive ---------- */
+@media(max-width:768px){
+  .hero h2 {
+    font-size: 2em;
+  }
+  .hero p {
+    font-size: 1em;
+  }
+  .button-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

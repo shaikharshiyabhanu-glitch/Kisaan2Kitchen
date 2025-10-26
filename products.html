@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Farm2Table</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Highlight and increase font for product names */
+    .product-name {
+      font-size: 1.2em;
+      font-weight: 600;
+      color: #2a7f62; /* greenish highlight */
+    }
+
+    /* Health benefit heading */
+    .health-benefit {
+      font-weight: 500;
+      font-style: italic;
+      color: #555;
+      margin-left: 10px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .dairy-card h4 {
+      font-size: 1.3em;
+      color: #2a7f62;
+    }
+
+    .dairy-card p.health-benefit {
+      font-style: italic;
+      color: #555;
+      margin: 5px 0 0 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Farm2Table Products</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jbuyer.html">Buyer Registration</a>
+      <a href="jfarmer.html">Farmer Registration</a>
+      <a href="jcontact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Seasonal Products -->
+  <section class="products">
+    <h2>🌾 Seasonal Products</h2>
+
+    <div class="season-table">
+      <table>
+        <thead>
+          <tr>
+            <th>❄️ Winter (Rabi)</th>
+            <th>🌧 Rainy (Kharif)</th>
+            <th>☀️ Summer (Zaid)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <!-- Winter Column -->
+            <td>
+              <h3>🥕 Vegetables</h3>
+              <ul>
+                <li>
+                  <span class="product-name">Carrot</span> — ₹40/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Good for eyes</div>
+                </li>
+                <li>
+                  <span class="product-name">Cauliflower</span> — ₹50/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Rich in fiber</div>
+                </li>
+                <li>
+                  <span class="product-name">Beetroot</span> — ₹45/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Detoxifying</div>
+                </li>
+                <li>
+                  <span class="product-name">Radish</span> — ₹30/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Good for digestion</div>
+                </li>
+                <li>
+                  <span class="product-name">Peas</span> — ₹60/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> High protein</div>
+                </li>
+              </ul>
+
+              <h3>🍎 Fruits</h3>
+              <ul>
+                <li>
+                  <span class="product-name">Apple</span> — ₹120/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Heart healthy</div>
+                </li>
+                <li>
+                  <span class="product-name">Orange</span> — ₹80/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Boosts immunity</div>
+                </li>
+                <li>
+                  <span class="product-name">Pomegranate</span> — ₹150/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Antioxidant rich</div>
+                </li>
+              </ul>
+
+              <h3>🌿 Leafy Vegetables</h3>
+              <ul>
+                <li>
+                  <span class="product-name">Spinach</span> — ₹25/bunch — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Iron rich</div>
+                </li>
+                <li>
+                  <span class="product-name">Methi</span> — ₹20/bunch — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Controls sugar</div>
+                </li>
+                <li>
+                  <span class="product-name">Fenugreek</span> — ₹20/bunch — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Detoxifying</div>
+                </li>
+              </ul>
+            </td>
+
+            <!-- Rainy Column -->
+            <td>
+              <h3>🥕 Vegetables</h3>
+              <ul>
+                <li>
+                  <span class="product-name">Brinjal</span> — ₹35/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Rich in antioxidants</div>
+                </li>
+                <li>
+                  <span class="product-name">Okra (Bhindi)</span> — ₹50/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> High fiber</div>
+                </li>
+                <li>
+                  <span class="product-name">Bottle Gourd</span> — ₹35/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Aids digestion</div>
+                </li>
+                <li>
+                  <span class="product-name">Cucumber</span> — ₹30/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Hydrating</div>
+                </li>
+              </ul>
+
+              <h3>🍎 Fruits</h3>
+              <ul>
+                <li>
+                  <span class="product-name">Banana</span> — ₹40/dozen — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Instant energy</div>
+                </li>
+                <li>
+                  <span class="product-name">Mango</span> — ₹100/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Boosts immunity</div>
+                </li>
+                <li>
+                  <span class="product-name">Papaya</span> — ₹45/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Good for skin</div>
+                </li>
+              </ul>
+
+              <h3>🌿 Leafy Vegetables</h3>
+              <ul>
+                <li>
+                  <span class="product-name">Coriander</span> — ₹15/bunch — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Improves digestion</div>
+                </li>
+                <li>
+                  <span class="product-name">Amaranth</span> — ₹20/bunch — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Calcium rich</div>
+                </li>
+                <li>
+                  <span class="product-name">Mint</span> — ₹10/bunch — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Refreshing</div>
+                </li>
+              </ul>
+            </td>
+
+            <!-- Summer Column -->
+            <td>
+              <h3>🥕 Vegetables</h3>
+              <ul>
+                <li>
+                  <span class="product-name">Tomato</span> — ₹40/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Antioxidant rich</div>
+                </li>
+                <li>
+                  <span class="product-name">Ladies Finger</span> — ₹50/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Good for heart</div>
+                </li>
+                <li>
+                  <span class="product-name">Ridge Gourd</span> — ₹35/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Aids digestion</div>
+                </li>
+                <li>
+                  <span class="product-name">Bitter Gourd</span> — ₹40/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Controls sugar</div>
+                </li>
+              </ul>
+
+              <h3>🍎 Fruits</h3>
+              <ul>
+                <li>
+                  <span class="product-name">Watermelon</span> — ₹30/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Keeps cool</div>
+                </li>
+                <li>
+                  <span class="product-name">Musk Melon</span> — ₹50/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Hydrating</div>
+                </li>
+                <li>
+                  <span class="product-name">Lychee</span> — ₹150/kg — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Immune booster</div>
+                </li>
+              </ul>
+
+              <h3>🌿 Leafy Vegetables</h3>
+              <ul>
+                <li>
+                  <span class="product-name">Lettuce</span> — ₹50/bunch — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Low calorie</div>
+                </li>
+                <li>
+                  <span class="product-name">Fenugreek</span> — ₹20/bunch — ✅ Available
+                  <div class="health-benefit"><strong>Health Benefit:</strong> Detoxifying</div>
+                </li>
+ </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+  </section>
+
+  <!-- Dairy Section -->
+  <section class="dairy">
+    <h2>🥛 Dairy Products (All Seasons)</h2>
+    <div class="dairy-grid">
+      <div class="dairy-card">
+        <h4>Milk</h4>
+        <p><strong>Available:</strong> ✅ Yes</p>
+        <p><strong>Price:</strong> ₹60/L</p>
+        <p><strong>Benefit:</strong> Strengthens bones</p>
+      </div>
+      <div class="dairy-card">
+        <h4>Curd</h4>
+        <p><strong>Available:</strong> ✅ Yes</p>
+        <p><strong>Price:</strong> ₹80/kg</p>
+        <p><strong>Benefit:</strong> Good for digestion</p>
+      </div>
+      <div class="dairy-card">
+        <h4>Butter</h4>
+        <p><strong>Available:</strong> ✅ Yes</p>
+        <p><strong>Price:</strong> ₹450/kg</p>
+        <p><strong>Benefit:</strong> Rich in vitamins</p>
+      </div>
+      <div class="dairy-card">
+        <h4>Cheese</h4>
+        <p><strong>Available:</strong> ✅ Yes</p>
+        <p><strong>Price:</strong> ₹500/kg</p>
+        <p><strong>Benefit:</strong> Protein rich</p>
+      </div>
+      <div class="dairy-card">
+        <h4>Paneer</h4>
+        <p><strong>Available:</strong> ✅ Yes</p>
+        <p><strong>Price:</strong> ₹400/kg</p>
+        <p><strong>Benefit:</strong> High protein</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Farm2Table</p>
+  </footer>
+</body>
+</html>
+
+                   
+
+
+                  
